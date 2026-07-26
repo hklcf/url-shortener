@@ -10,6 +10,6 @@
     "test": "echo 'See test/ directory for manual test scripts'"
   },
   "devDependencies": {
-    "wrangler": "^4.0.0"
+    "wrangler": "^4.114.0"
   }
 }
